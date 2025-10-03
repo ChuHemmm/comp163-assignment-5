@@ -1,2 +1,6 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+"Challenge 1: Collatz sequence - while loop for unknown iterations"
+"Challenge 2: Prime checker - for loop for known range"
+"Challenge 3: Multiplication grid - nested loops for 2D data"
+git add README.md + git commit -m "Add loop design documentation"
